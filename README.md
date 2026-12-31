@@ -39,3 +39,14 @@ The dataset contains customer information such as age, gender, profession, work 
 
 ## Conclusion
 This project demonstrates how K-Means Clustering can be used to identify different customer groups and understand their spending patterns. These insights can help businesses make better marketing and customer-targeting decisions.
+
+## Project Visualizations
+
+### 1. Elbow Method
+![Elbow Method](Elbow_Method.png)
+
+### 2. Customer Distribution by Cluster
+![Customer Distribution](Customer_Distribution_by_Cluster.png)
+
+### 3. Spending Behaviour Across Clusters
+![Spending Behaviour](Spending_Behaviour_Across_Clusters.png)
